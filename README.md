@@ -21,11 +21,11 @@
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🧪 | **셰이더** | Uber Shader, 매크로 변형 컴파일, 뷰포트별 Lighting Model 선택 |
-| 💡 | **라이팅** | Lambert, Gouraud, Point Light(반경 와이어프레임) |
-| 🗺️ | **노멀맵** | 탄젠트 계산, 머티리얼 패널(Normal Scale, Flip Y), MTL 확장(Ks/Ke/Ns/map_Bump) |
+| 🧪 | **셰⁠이⁠더** | Uber Shader, 매⁠크⁠로 변⁠형 컴⁠파⁠일, 뷰⁠포⁠트⁠별 Lighting Model 선⁠택 |
+| 💡 | **라⁠이⁠팅** | Lambert, Gouraud, Point Light(반⁠경 와⁠이⁠어⁠프⁠레⁠임) |
+| 🗺️ | **노⁠멀⁠맵** | 탄⁠젠⁠트 계⁠산, 머⁠티⁠리⁠얼 패⁠널(Normal Scale, Flip Y), MTL 확⁠장(Ks/Ke/Ns/map_Bump) |
 
 > 📂 **주요 파일:** `StaticMeshShader.hlsl`, `PointLightComponent.*`, `ObjImporter.cpp`
 
@@ -52,9 +52,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| PortalCube, minkyole, KoJunwon, minggong222 | 18개 (merge 제외) |
+| PortalCube, minkyole, KoJunwon, minggong222 | 18개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week7/releases/tag/v1.0)
 
