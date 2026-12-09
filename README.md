@@ -34,11 +34,11 @@
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart TD
-    A[뷰포트 Lighting Model 선택] --> B[셰이더 매크로 정의]
-    B --> C[Uber Shader 변형 컴파일]
-    D[Light 수집 · 상수 버퍼] --> E[픽셀 · 정점 셰이딩<br/>Lambert / Gouraud]
+    A[뷰포트<br/>Lighting Model<br/>선택] --> B[셰이더 매크로<br/>정의]
+    B --> C[Uber Shader<br/>변형 컴파일]
+    D[Light 수집 ·<br/>상수 버퍼] --> E[픽셀 · 정점<br/>셰이딩<br/>Lambert /<br/>Gouraud]
     C --> E
-    F[노멀맵 · 탄젠트] --> E
+    F[노멀맵 ·<br/>탄젠트] --> E
     E --> G[최종 색]
 ```
 
