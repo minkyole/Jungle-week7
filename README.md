@@ -33,7 +33,7 @@
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[뷰포트 Lighting Model 선택] --> B[셰이더 매크로 정의]
     B --> C[Uber Shader 변형 컴파일]
     D[Light 수집 · 상수 버퍼] --> E[픽셀 · 정점 셰이딩<br/>Lambert / Gouraud]
