@@ -32,6 +32,7 @@
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[뷰포트 Lighting Model 선택] --> B[셰이더 매크로 정의]
     B --> C[Uber Shader 변형 컴파일]
